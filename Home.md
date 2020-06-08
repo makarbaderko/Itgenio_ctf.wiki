@@ -2,6 +2,6 @@
 Добро пожаловать в Инструкцию по использованию CTF
 
 ***
-> [https://github.com/makarbaderko/Itgenio_ctf/wiki/Main](Инструкция)
+> [Инструкция](https://github.com/makarbaderko/Itgenio_ctf/wiki/Main)
 
 ***
